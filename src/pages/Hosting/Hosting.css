@@ -1,0 +1,64 @@
+.hosting-page {
+  padding: 40px 24px;
+  max-width: 1400px;
+  margin: 0 auto;
+  min-height: calc(100vh - 200px);
+}
+
+.hosting-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.hosting-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #333;
+  margin: 0;
+}
+
+.hosting-empty {
+  text-align: center;
+  padding: 60px 24px;
+}
+
+.hosting-empty p {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 24px;
+}
+
+.hosting-spaces-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.hosting-space-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.hosting-space-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.hosting-space-actions button {
+  flex: 1;
+}
+
+@media (max-width: 768px) {
+  .hosting-header {
+    flex-direction: column;
+    gap: 16px;
+    align-items: stretch;
+  }
+
+  .hosting-spaces-grid {
+    grid-template-columns: 1fr;
+  }
+}

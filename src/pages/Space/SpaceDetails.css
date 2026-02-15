@@ -1,0 +1,260 @@
+.space-details {
+  padding: 40px 24px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.space-details-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.space-details-left {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.space-details-image-container {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.space-details-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.space-details-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(255, 255, 255, 0.9);
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease;
+}
+
+.space-details-nav:hover {
+  background-color: white;
+}
+
+.space-details-nav-left {
+  left: 16px;
+}
+
+.space-details-nav-right {
+  right: 16px;
+}
+
+.space-details-booking-section {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 24px;
+  background-color: #f8f9fa;
+  border-radius: 12px;
+}
+
+.space-details-interval-selector h3,
+.space-details-date-selector h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 12px 0;
+  color: #333;
+}
+
+.space-details-date-input {
+  padding: 12px 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.interval-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.interval-button {
+  flex: 1;
+  padding: 12px 24px;
+  border: 2px solid #e0e0e0;
+  background-color: white;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.interval-button.active {
+  background-color: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+.space-details-right {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.space-details-available {
+  color: #28a745;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.space-details-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #333;
+  margin: 0;
+}
+
+.space-details-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.space-details-feature {
+  font-size: 14px;
+  color: #666;
+  background-color: #f0f0f0;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+.space-details-price {
+  font-size: 48px;
+  font-weight: 700;
+  color: #007bff;
+}
+
+.space-details-rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.space-details-stars {
+  display: flex;
+  gap: 4px;
+}
+
+.star {
+  font-size: 20px;
+  color: #ddd;
+}
+
+.star.filled {
+  color: #ffc107;
+}
+
+.space-details-ratings-count {
+  font-size: 14px;
+  color: #666;
+}
+
+.space-details-specs {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 24px;
+  background-color: #f8f9fa;
+  border-radius: 12px;
+}
+
+.space-details-spec {
+  font-size: 16px;
+  color: #333;
+}
+
+.space-details-spec strong {
+  color: #666;
+  margin-right: 8px;
+}
+
+.space-details-host {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  padding: 24px;
+  background-color: #f8f9fa;
+  border-radius: 12px;
+}
+
+.space-details-host-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  overflow: hidden;
+}
+
+.space-details-host-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.space-details-host-info {
+  flex: 1;
+}
+
+.space-details-host-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.space-details-host-description {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.space-details-host-rating {
+  display: flex;
+  gap: 2px;
+}
+
+.space-details-error {
+  text-align: center;
+  padding: 60px 24px;
+  font-size: 24px;
+  color: #666;
+}
+
+@media (max-width: 968px) {
+  .space-details-container {
+    grid-template-columns: 1fr;
+  }
+
+  .space-details-image-container {
+    height: 400px;
+  }
+
+  .space-details-price {
+    font-size: 36px;
+  }
+}
